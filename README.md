@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/alba-romero/leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/alba-romero/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/alba-romero/leetcode/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 | [1140-stone-game-ii](https://github.com/alba-romero/leetcode/tree/master/1140-stone-game-ii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/alba-romero/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Enumeration
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/alba-romero/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/alba-romero/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/alba-romero/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/alba-romero/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/alba-romero/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/alba-romero/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/alba-romero/leetcode/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/alba-romero/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/alba-romero/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 | [1140-stone-game-ii](https://github.com/alba-romero/leetcode/tree/master/1140-stone-game-ii) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/alba-romero/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/alba-romero/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -96,12 +99,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/alba-romero/leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/alba-romero/leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/alba-romero/leetcode/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/alba-romero/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/alba-romero/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/alba-romero/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/alba-romero/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Stack
 |  |
@@ -125,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/alba-romero/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/alba-romero/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/alba-romero/leetcode/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
 | ------- |
